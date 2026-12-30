@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "markdownlint-cli2": "^0.25.0",
-    "vitepress-plugin-llms": "^1.15.0"
+    "vitepress-plugin-llms": "^1.16.0"
   },
   "5432_fr": {
     "social": {
